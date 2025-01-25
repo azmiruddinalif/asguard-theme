@@ -1,0 +1,23 @@
+{
+  "name": "Asguard",
+  "displayName": "Asguard",
+  "description": "Asguard Vs Code Theme",
+  "publisher": "Azmir",
+  "version": "1.0.2",
+  "engines": {
+    "vscode": "^1.96.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "icon": "assets/logo.png",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Asguard",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Yard-color-theme.json"
+      }
+    ]
+  }
+}
